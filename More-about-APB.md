@@ -21,7 +21,8 @@
 * If write data bus to be valid completely without `pstrb` signal then entire 4 bytes(32 bits)of data should be transmitted so which consumes more power electrically, so by using `pstrb` signal we can represent the entire 32 bit data with 4 bits by selecting the 4 bytes so that we can reduce the power and also we can reduce number of toggles.
 * below figure shows how `pstrb` represents the data while a transfer.    
     
- ![image](https://user-images.githubusercontent.com/113413253/206147067-b52d73e6-0810-4c43-aab8-fb24ae2a7b02.png)  
+    
+<img src="https://user-images.githubusercontent.com/113413253/206147067-b52d73e6-0810-4c43-aab8-fb24ae2a7b02.png" width ="400">
 
      Fig.1 pstrb 
 

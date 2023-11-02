@@ -1,0 +1,1 @@
+[next page](https://github.com/muneeb-mbytes/apb_avip/wiki/2.-Block-Diagram)
